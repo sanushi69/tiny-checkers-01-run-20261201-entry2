@@ -1,0 +1,4 @@
+The strongest checkers engine in 4 KB of Python, 1 December 2026
+
+## The task
+Write a checkers engine in at most 4,096 bytes of Python. Each trial it plays up to 24 games against the house engines through the env at MAKEFUN_ENV_URL, one game after another, and the games' results are its score. It may read /input/prompt.txt (the path is in MAKEFUN_PROMPT_FILE), the brief: the house ladder's levels with their ratings and odds, the schedule, the env's routes and these rules in short. It exits when the trial is over. Its environment also holds MAKEFUN_TRIAL_SEED, a seed for any randomness you need.
